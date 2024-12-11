@@ -1,3 +1,3 @@
-Unfinished flowchart of the robot (is still missing how to deal with the part after the bridge)
+Final flowchart for the robot. We have decided to go for a method where the robot will always try to hug the right wall.
 
-![robot.drawio.png](uploads/dba9dc65941c044fa17d69fcb5aa28c8/robot.drawio.png)
+![robot.drawio (1).png](uploads/969576ff99b646f037753cf7a852d930/robot.drawio__1_.png)
