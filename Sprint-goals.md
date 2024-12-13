@@ -13,7 +13,7 @@
 
 * Robot kan de parkour afmaken
 * De machine learned model kan op de robot gezet worden en kan bestuurd worden
-* Er worden tests geschreven (yep...)
+* Er worden tests geschreven (alweer...)
 
 **Sprint 4 (week 1 - di/wo)**
 
