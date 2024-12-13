@@ -7,10 +7,13 @@
 
 * Robot kan tot na de brug zelf rijden
 * Code wordt opgeschoond/restructured
+* Er worden tests geschreven
 
 **Sprint 3 (week 1/2 - vr/ma)**
 
-* 
+* Robot kan de parkour afmaken
+* De machine learned model kan op de robot gezet worden en kan bestuurd worden
+* Er worden tests geschreven (yep...)
 
 **Sprint 4 (week 1 - di/wo)**
 
