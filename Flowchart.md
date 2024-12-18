@@ -14,4 +14,4 @@ We then decided to go for a method where the robot tries to hug the right wall (
 
 We then decided on a method where the robot would constantly check for the distance to the wall and make slight adjustments whenever it changes. Not only can the robot smoothly solve the maze, it can also solve mazes with round walls! 
 
-![robot2.drawio.png](uploads/3ca08a08f9148abb6ebab858a5897691/robot2.drawio.png)
+![robot2.drawio](uploads/04e4eb93cdb2caaa13afc768c37a46f6/robot2.drawio.png)
