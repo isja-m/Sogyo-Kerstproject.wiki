@@ -1,0 +1,16 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = git@git.sogyo.nl:academy/projects/christmas/2024/team-3.wiki.git
+	fetch = +refs/*:refs/*
+	mirror = true
+[remote "githu"]
+	url = https://github.com/isja-m/Sogyo-Kerstproject.wiki.git
+	fetch = +refs/heads/*:refs/remotes/githu/*
+[remote "github"]
+	url = https://github.com/isja-m/Sogyo-Kerstproject.wiki.git
+	fetch = +refs/heads/*:refs/remotes/github/*
